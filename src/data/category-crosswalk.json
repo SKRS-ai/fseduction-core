@@ -1,0 +1,351 @@
+{
+ "generated": "2026-12-31",
+ "purpose": "Importer crosswalk: map licensed feed/source categories into the FSeduction taxonomy (FRX 29-category standard). Test-feed aliases from DesiPorn.tube are included from Neo's test catalog.",
+ "taxonomy": [
+  {
+   "slug": "solo",
+   "name": "Solo",
+   "blurb": "Single-performer scenes and self-pleasure features.",
+   "source_aliases": [
+    "Solo"
+   ],
+   "test_items": 5
+  },
+  {
+   "slug": "couples",
+   "name": "Couples",
+   "blurb": "Two-performer scenes, amateur and studio.",
+   "source_aliases": [
+    "Couples",
+    "Wife",
+    "Romance",
+    "Couple"
+   ],
+   "test_items": 0
+  },
+  {
+   "slug": "glamour-softcore",
+   "name": "Glamour / Softcore",
+   "blurb": "Non-explicit and softcore glamour features.",
+   "source_aliases": [
+    "Glamour",
+    "Softcore",
+    "Erotic"
+   ],
+   "test_items": 0
+  },
+  {
+   "slug": "lesbian",
+   "name": "Lesbian",
+   "blurb": "Girl/girl studio and amateur content.",
+   "source_aliases": [
+    "Lesbian"
+   ],
+   "test_items": 1
+  },
+  {
+   "slug": "gay",
+   "name": "Gay",
+   "blurb": "Male/male studio content.",
+   "source_aliases": [
+    "Gay"
+   ],
+   "test_items": 0
+  },
+  {
+   "slug": "trans",
+   "name": "Trans",
+   "blurb": "Trans performer studio content.",
+   "source_aliases": [
+    "Trans",
+    "Shemale",
+    "Transgender"
+   ],
+   "test_items": 0
+  },
+  {
+   "slug": "group-threesome",
+   "name": "Group & Threesome",
+   "blurb": "Three-or-more performer scenes.",
+   "source_aliases": [
+    "Threesome",
+    "Group",
+    "Orgy",
+    "Gangbang"
+   ],
+   "test_items": 0
+  },
+  {
+   "slug": "anal",
+   "name": "Anal",
+   "blurb": "Mainstream studio anal category.",
+   "source_aliases": [
+    "Anal"
+   ],
+   "test_items": 3
+  },
+  {
+   "slug": "oral",
+   "name": "Oral",
+   "blurb": "Blowjob, deepthroat, handjob and facial features.",
+   "source_aliases": [
+    "Oral",
+    "Blowjob",
+    "Deepthroat",
+    "Deep Throat",
+    "Handjob",
+    "Facial",
+    "Cumshot"
+   ],
+   "test_items": 5
+  },
+  {
+   "slug": "pov",
+   "name": "POV",
+   "blurb": "First-person point-of-view format, all pairings.",
+   "source_aliases": [
+    "POV"
+   ],
+   "test_items": 8
+  },
+  {
+   "slug": "amateur",
+   "name": "Amateur",
+   "blurb": "Verified amateur and creator-style licensed content.",
+   "source_aliases": [
+    "Amateur",
+    "Homemade",
+    "Webcam"
+   ],
+   "test_items": 50
+  },
+  {
+   "slug": "reality",
+   "name": "Reality",
+   "blurb": "Reality-format studio series.",
+   "source_aliases": [
+    "Reality"
+   ],
+   "test_items": 0
+  },
+  {
+   "slug": "milf",
+   "name": "MILF",
+   "blurb": "Mainstream studio MILF category.",
+   "source_aliases": [
+    "MILF",
+    "Mom",
+    "Stepmom",
+    "Aunty",
+    "Bhabhi",
+    "Housewife",
+    "Wife"
+   ],
+   "test_items": 7
+  },
+  {
+   "slug": "young-18",
+   "name": "18+ Young",
+   "blurb": "18+ young-adult studio category. All performers are 18 or older.",
+   "source_aliases": [
+    "Teens",
+    "Teen",
+    "Teen 18+",
+    "18+",
+    "College",
+    "Young"
+   ],
+   "test_items": 2
+  },
+  {
+   "slug": "mature",
+   "name": "Mature",
+   "blurb": "Older-performer studio content.",
+   "source_aliases": [
+    "Mature",
+    "Granny",
+    "Old"
+   ],
+   "test_items": 0
+  },
+  {
+   "slug": "interracial",
+   "name": "Interracial",
+   "blurb": "Mainstream studio interracial category.",
+   "source_aliases": [
+    "Interracial"
+   ],
+   "test_items": 2
+  },
+  {
+   "slug": "ebony",
+   "name": "Ebony",
+   "blurb": "Mainstream studio ebony category.",
+   "source_aliases": [
+    "Ebony",
+    "Black"
+   ],
+   "test_items": 0
+  },
+  {
+   "slug": "latina",
+   "name": "Latina",
+   "blurb": "Mainstream studio latina category.",
+   "source_aliases": [
+    "Latina",
+    "Latino"
+   ],
+   "test_items": 0
+  },
+  {
+   "slug": "asian",
+   "name": "Asian",
+   "blurb": "Asian and Desi / South Asian studio and amateur content.",
+   "source_aliases": [
+    "Asian",
+    "Indian",
+    "Desi",
+    "Japanese",
+    "Korean",
+    "Thai"
+   ],
+   "test_items": 51
+  },
+  {
+   "slug": "bbw",
+   "name": "BBW",
+   "blurb": "Mainstream studio BBW category.",
+   "source_aliases": [
+    "BBW",
+    "Chubby",
+    "Fat",
+    "Plump"
+   ],
+   "test_items": 5
+  },
+  {
+   "slug": "big-tits",
+   "name": "Big Tits",
+   "blurb": "Body-type studio category.",
+   "source_aliases": [
+    "Big Tits",
+    "Busty",
+    "Big Boobs"
+   ],
+   "test_items": 3
+  },
+  {
+   "slug": "big-ass",
+   "name": "Big Ass",
+   "blurb": "Body-type studio category.",
+   "source_aliases": [
+    "Big Ass",
+    "Big Butt",
+    "PAWG"
+   ],
+   "test_items": 13
+  },
+  {
+   "slug": "fetish-bdsm",
+   "name": "Fetish & BDSM",
+   "blurb": "Consensual fetish and BDSM studio fare.",
+   "source_aliases": [
+    "Fetish",
+    "BDSM",
+    "Bondage",
+    "Feet",
+    "Hairy"
+   ],
+   "test_items": 4
+  },
+  {
+   "slug": "massage",
+   "name": "Massage",
+   "blurb": "Mainstream studio massage category.",
+   "source_aliases": [
+    "Massage"
+   ],
+   "test_items": 1
+  },
+  {
+   "slug": "parody",
+   "name": "Parody",
+   "blurb": "Studio parody titles.",
+   "source_aliases": [
+    "Parody"
+   ],
+   "test_items": 0
+  },
+  {
+   "slug": "vintage-classic",
+   "name": "Vintage / Classic",
+   "blurb": "Classic-era studio catalog.",
+   "source_aliases": [
+    "Vintage",
+    "Classic",
+    "Retro"
+   ],
+   "test_items": 0
+  },
+  {
+   "slug": "vr",
+   "name": "VR",
+   "blurb": "Virtual-reality format scenes.",
+   "source_aliases": [
+    "VR",
+    "Virtual Reality"
+   ],
+   "test_items": 0
+  },
+  {
+   "slug": "hentai-animated",
+   "name": "Hentai & Animated",
+   "blurb": "Animated adult content.",
+   "source_aliases": [
+    "Hentai",
+    "Anime",
+    "Cartoon",
+    "Animated"
+   ],
+   "test_items": 0
+  },
+  {
+   "slug": "behind-the-scenes",
+   "name": "Behind the Scenes",
+   "blurb": "Interviews, set tours and creator features.",
+   "source_aliases": [
+    "Behind the Scenes",
+    "BTS",
+    "Interview"
+   ],
+   "test_items": 0
+  }
+ ],
+ "facets": {
+  "duration": {
+   "short": "<10:00",
+   "medium": "10:00-20:00",
+   "full": ">20:00"
+  },
+  "quality": [
+   "SD",
+   "HD",
+   "4K",
+   "VR"
+  ],
+  "studio": "source_name on each item",
+  "performer": "performers[] on each item",
+  "access": [
+   "free",
+   "premium"
+  ]
+ },
+ "notes": [
+  "Source tag 'Indian'/'Desi' maps to category 'asian' (region facet: Desi / South Asian).",
+  "Source tags 'Deepthroat', 'Blowjob', 'Handjob', 'Facial', 'Cumshot' map to 'oral'.",
+  "Source tags 'Teens'/'Teen 18+' map to 'young-18' \u2014 18+ only, per the category standard.",
+  "Source tags 'Chubby'/'Plump' map to 'bbw'; 'Hairy' maps to 'fetish-bdsm' (kept as tag as well).",
+  "Unmapped performer-shaped tags (two+ words, no alias hit) land in performers[].",
+  "Every imported item must carry: title, duration, thumbnail, source_name, source_url or embed, categories[], access, and the producer's 2257 custodian reference before publish."
+ ]
+}

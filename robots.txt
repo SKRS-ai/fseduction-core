@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# FSeduction is an adults-only site (RTA labeled).
+Sitemap: https://fseduction.com/sitemap.xml
